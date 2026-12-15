@@ -1,0 +1,194 @@
+{
+  "username": "t31sha",
+  "displayLogin": "T31SHA",
+  "shortName": "SHARAHBILL",
+  "fullName": "Sharahbill Mohamed Abdi",
+  "role": "Data & Machine Learning Engineer · AI for Kenya & East Africa",
+  "location": "Nairobi, Kenya",
+  "photo": "profile/avatar.png",
+  "photoCrop": {
+    "left": 215,
+    "top": 65,
+    "size": 340
+  },
+  "about": [
+    {
+      "message": "build: practical AI for Kenya & East Africa (floods, drought, crops)",
+      "date": "today"
+    },
+    {
+      "message": "teach: Python data analysis, part-time @ Trainify",
+      "date": "this week"
+    },
+    {
+      "message": "ship: Data Science program, Moringa School",
+      "date": "Apr 2026"
+    },
+    {
+      "message": "join: Research & Decision Intelligence Lead @ Cortech Consulting Group",
+      "date": "2025"
+    },
+    {
+      "message": "publish: \"Wired for Discipline\", my book on Amazon",
+      "date": "author"
+    },
+    {
+      "message": "init: founder of AMMANARC (Amana RC)",
+      "date": "founder"
+    },
+    {
+      "message": "study: BSc Mathematics & Computing, Open University of Kenya",
+      "date": "degree"
+    },
+    {
+      "message": "i18n: speaks Somali, English & Kiswahili",
+      "date": "always"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "XGBoost",
+      "line": "tree"
+    },
+    {
+      "name": "SHAP",
+      "line": "bars"
+    },
+    {
+      "name": "Optuna",
+      "icon": "siOptuna"
+    },
+    {
+      "name": "TensorFlow",
+      "icon": "siTensorflow"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "siFastapi"
+    },
+    {
+      "name": "Streamlit",
+      "icon": "siStreamlit"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "GeoPandas",
+      "icon": "siGeopandas"
+    },
+    {
+      "name": "pandas",
+      "icon": "siPandas"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "siScikitlearn"
+    },
+    {
+      "name": "SQL",
+      "line": "db"
+    },
+    {
+      "name": "Power BI",
+      "line": "chart"
+    },
+    {
+      "name": "Tableau",
+      "line": "plus"
+    },
+    {
+      "name": "Excel",
+      "line": "grid"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Nairobi Flood Guard",
+      "repo": "Nairobi_Flood_Guard-AI",
+      "link": "https://github.com/T31SHA/Nairobi_Flood_Guard-AI",
+      "description": "Early flood warning and route optimisation for Nairobi. XGBoost model, ROC AUC 0.889.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "tags": [
+        "xgboost",
+        "geospatial",
+        "early-warning"
+      ]
+    },
+    {
+      "name": "SPEI Drought Forecaster",
+      "repo": "Drought-Forcasting_Prediction",
+      "link": "https://github.com/T31SHA/Drought-Forcasting_Prediction",
+      "description": "1-, 3- and 6-month SPEI drought forecasts. 95.1% explained variance.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "tags": [
+        "forecasting",
+        "climate",
+        "spei"
+      ]
+    },
+    {
+      "name": "CassavaWatch",
+      "repo": "CassavaWatch",
+      "link": "https://github.com/T31SHA/CassavaWatch",
+      "description": "Farmers photograph cassava leaves and get an instant disease check. 1.11 MB TFLite model.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": [
+        "tflite",
+        "computer-vision",
+        "agriculture"
+      ]
+    },
+    {
+      "name": "Data/ML Handbook",
+      "repo": "data-ml-handbook",
+      "link": "https://github.com/T31SHA/data-ml-handbook",
+      "description": "A 147-page open-source handbook for data science and machine learning.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "tags": [
+        "handbook",
+        "machine-learning",
+        "open-source"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "label": "t31sha",
+      "url": "https://github.com/t31sha",
+      "icon": "siGithub"
+    },
+    {
+      "name": "LinkedIn",
+      "label": "sharahbill-abdi",
+      "url": "https://www.linkedin.com/in/sharahbill-abdi-6b3463362",
+      "line": "in"
+    },
+    {
+      "name": "Portfolio",
+      "label": "netlify.app",
+      "url": "https://sharahbill-t31sha.netlify.app/",
+      "line": "globe"
+    },
+    {
+      "name": "Email",
+      "label": "asharahbiil@gmail.com",
+      "url": "mailto:asharahbiil@gmail.com",
+      "line": "mail"
+    }
+  ]
+}
